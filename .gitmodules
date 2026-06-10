@@ -1,0 +1,6 @@
+[submodule "projeto-frontend"]
+	path = projeto-frontend
+	url = git@github.com:neilsondev/projeto-frontend.git
+[submodule "projeto-backend"]
+	path = projeto-backend
+	url = git@github.com:neilsondev/projeto-backend.git
